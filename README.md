@@ -48,12 +48,12 @@ Total: **672,983** lines of code across **1740** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 2 | 1 | 7 | 1 | 158 |
-| last60d | 2026-10-02 | 3 | 8 | 1 | 22 | 1 | 351 |
-| 90d | 2026-09-02 | 5 | 8 | 1 | 22 | 1 | 669 |
-| last180d | 2026-06-04 | 15 | 10 | 1 | 22 | 1 | 1144 |
-| 360d | 2025-12-06 | 19 | 10 | 1 | 22 | 1 | 1246 |
-| last720d | 2024-12-11 | 19 | 10 | 1 | 22 | 1 | 1293 |
+| 30d | 2026-11-02 | 3 | 2 | 1 | 7 | 1 | 158 |
+| last60d | 2026-10-03 | 3 | 7 | 1 | 22 | 1 | 351 |
+| 90d | 2026-09-03 | 5 | 8 | 1 | 22 | 1 | 669 |
+| last180d | 2026-06-05 | 15 | 10 | 1 | 22 | 1 | 1144 |
+| 360d | 2025-12-07 | 19 | 10 | 1 | 22 | 1 | 1246 |
+| last720d | 2024-12-12 | 19 | 10 | 1 | 22 | 1 | 1293 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for many-ai-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:55:28Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:00:09Z._
