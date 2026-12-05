@@ -14,15 +14,15 @@ x install many-ai-cli
 
 ## Code insight
 
-Total: **672,983** lines of code across **1740** files in the top 5 languages.
+Total: **717,678** lines of code across **1821** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 235,909 | 3,150 | 2,871 | 550 |
-| Json | 188,882 | 0 | 0 | 186 |
+| Rust | 272,574 | 4,302 | 3,879 | 590 |
+| Json | 189,958 | 0 | 0 | 189 |
 | Go | 140,797 | 22,434 | 12,233 | 697 |
-| TypeScript | 72,362 | 9,729 | 6,555 | 264 |
-| Css | 14,091 | 1,383 | 925 | 43 |
+| TypeScript | 77,561 | 10,234 | 6,925 | 299 |
+| Css | 14,598 | 1,465 | 930 | 46 |
 
 ## Source
 
@@ -32,8 +32,8 @@ Total: **672,983** lines of code across **1740** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.11.1` (2026-11-21)
-- **Last commit**: 2026-11-21
+- **Latest**: `v0.12.1` (2026-12-04)
+- **Last commit**: 2026-12-04
 - **Assets in release**: 15
 
 ## Popularity
@@ -42,38 +42,38 @@ Total: **672,983** lines of code across **1740** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 10 · **Open PRs**: 1 · **Closed issues**: 22 · **Open issues**: 1 · **Commits**: 1293
+- **Releases**: 20 · **Merged PRs**: 10 · **Open PRs**: 1 · **Closed issues**: 22 · **Open issues**: 1 · **Commits**: 1466
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 3 | 2 | 1 | 7 | 1 | 158 |
-| last60d | 2026-10-05 | 3 | 6 | 1 | 22 | 1 | 351 |
-| 90d | 2026-09-05 | 5 | 8 | 1 | 22 | 1 | 669 |
-| last180d | 2026-06-07 | 15 | 10 | 1 | 22 | 1 | 1144 |
-| 360d | 2025-12-09 | 19 | 10 | 1 | 22 | 1 | 1246 |
-| last720d | 2024-12-14 | 19 | 10 | 1 | 22 | 1 | 1293 |
+| 30d | 2026-11-05 | 4 | 2 | 1 | 7 | 1 | 315 |
+| last60d | 2026-10-06 | 4 | 6 | 1 | 22 | 1 | 508 |
+| 90d | 2026-09-06 | 6 | 8 | 1 | 22 | 1 | 826 |
+| last180d | 2026-06-08 | 16 | 10 | 1 | 22 | 1 | 1301 |
+| 360d | 2025-12-10 | 20 | 10 | 1 | 22 | 1 | 1403 |
+| last720d | 2024-12-15 | 20 | 10 | 1 | 22 | 1 | 1466 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [many-ai-cli-0.11.1-1.x86_64.rpm](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/many-ai-cli-0.11.1-1.x86_64.rpm) | 21.0 MiB | `runtime/rpm/x86_64` |
-| [many-ai-cli-0.11.1-1.x86_64.rpm.spdx.json](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/many-ai-cli-0.11.1-1.x86_64.rpm.spdx.json) | 5.9 KiB | `other` |
-| [many-ai-cli-0.11.1-linux-x64.deb](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/many-ai-cli-0.11.1-linux-x64.deb) | 15.6 MiB | `other` |
-| [many-ai-cli-0.11.1-linux-x64.deb.spdx.json](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/many-ai-cli-0.11.1-linux-x64.deb.spdx.json) | 5.9 KiB | `other` |
-| [many-ai-cli-0.11.1-linux-x64.zip](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/many-ai-cli-0.11.1-linux-x64.zip) | 21.4 MiB | `other` |
-| [many-ai-cli-0.11.1-linux-x64.zip.spdx.json](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/many-ai-cli-0.11.1-linux-x64.zip.spdx.json) | 3.0 KiB | `other` |
-| [many-ai-cli-0.11.1-macos-apple-silicon.zip](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/many-ai-cli-0.11.1-macos-apple-silicon.zip) | 19.4 MiB | `native/darwin/x64` |
-| [many-ai-cli-0.11.1-macos-apple-silicon.zip.spdx.json](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/many-ai-cli-0.11.1-macos-apple-silicon.zip.spdx.json) | 3.0 KiB | `native/darwin/x64` |
-| [many-ai-cli-0.11.1-macos-intel.zip](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/many-ai-cli-0.11.1-macos-intel.zip) | 20.3 MiB | `native/darwin/x64` |
-| [many-ai-cli-0.11.1-macos-intel.zip.spdx.json](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/many-ai-cli-0.11.1-macos-intel.zip.spdx.json) | 3.0 KiB | `native/darwin/x64` |
-| [many-ai-cli-0.11.1-windows-x64.zip](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/many-ai-cli-0.11.1-windows-x64.zip) | 19.4 MiB | `native/win/x64` |
-| [many-ai-cli-0.11.1-windows-x64.zip.spdx.json](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/many-ai-cli-0.11.1-windows-x64.zip.spdx.json) | 9.1 KiB | `native/win/x64` |
-| [SHA256SUMS.txt](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/SHA256SUMS.txt) | 1.2 KiB | `other` |
-| [SHA256SUMS.txt.pem](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/SHA256SUMS.txt.pem) | 3.3 KiB | `other` |
-| [SHA256SUMS.txt.sig](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/SHA256SUMS.txt.sig) | 96 B | `other` |
+| [many-ai-cli-0.12.1-1.x86_64.rpm](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/many-ai-cli-0.12.1-1.x86_64.rpm) | 22.4 MiB | `runtime/rpm/x86_64` |
+| [many-ai-cli-0.12.1-1.x86_64.rpm.spdx.json](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/many-ai-cli-0.12.1-1.x86_64.rpm.spdx.json) | 5.9 KiB | `other` |
+| [many-ai-cli-0.12.1-linux-x64.deb](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/many-ai-cli-0.12.1-linux-x64.deb) | 16.7 MiB | `other` |
+| [many-ai-cli-0.12.1-linux-x64.deb.spdx.json](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/many-ai-cli-0.12.1-linux-x64.deb.spdx.json) | 5.9 KiB | `other` |
+| [many-ai-cli-0.12.1-linux-x64.zip](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/many-ai-cli-0.12.1-linux-x64.zip) | 22.9 MiB | `other` |
+| [many-ai-cli-0.12.1-linux-x64.zip.spdx.json](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/many-ai-cli-0.12.1-linux-x64.zip.spdx.json) | 3.0 KiB | `other` |
+| [many-ai-cli-0.12.1-macos-apple-silicon.zip](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/many-ai-cli-0.12.1-macos-apple-silicon.zip) | 20.8 MiB | `native/darwin/x64` |
+| [many-ai-cli-0.12.1-macos-apple-silicon.zip.spdx.json](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/many-ai-cli-0.12.1-macos-apple-silicon.zip.spdx.json) | 3.0 KiB | `native/darwin/x64` |
+| [many-ai-cli-0.12.1-macos-intel.zip](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/many-ai-cli-0.12.1-macos-intel.zip) | 21.7 MiB | `native/darwin/x64` |
+| [many-ai-cli-0.12.1-macos-intel.zip.spdx.json](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/many-ai-cli-0.12.1-macos-intel.zip.spdx.json) | 3.0 KiB | `native/darwin/x64` |
+| [many-ai-cli-0.12.1-windows-x64.zip](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/many-ai-cli-0.12.1-windows-x64.zip) | 20.7 MiB | `native/win/x64` |
+| [many-ai-cli-0.12.1-windows-x64.zip.spdx.json](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/many-ai-cli-0.12.1-windows-x64.zip.spdx.json) | 9.1 KiB | `native/win/x64` |
+| [SHA256SUMS.txt](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/SHA256SUMS.txt) | 1.2 KiB | `other` |
+| [SHA256SUMS.txt.pem](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/SHA256SUMS.txt.pem) | 3.3 KiB | `other` |
+| [SHA256SUMS.txt.sig](https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/SHA256SUMS.txt.sig) | 96 B | `other` |
 
 ## Improve this data
 
@@ -84,4 +84,4 @@ Install metadata for many-ai-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:40:22Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:30:49Z._
