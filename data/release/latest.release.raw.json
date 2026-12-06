@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 17486736,
       "digest": "sha256:6fcbd4d75cbb3717264b9ccc0b671268a0b4d050842dbea196fd6fd07436c33d",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-04T06:43:47Z",
       "updated_at": "2026-12-04T06:43:48Z",
       "browser_download_url": "https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/many-ai-cli-0.12.1-linux-x64.deb"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 21731846,
       "digest": "sha256:0e825eb6c993a0e7f99ecb27b42056268a67377773a4c9d9ad57161d77af50be",
-      "download_count": 27,
+      "download_count": 38,
       "created_at": "2026-12-04T06:43:49Z",
       "updated_at": "2026-12-04T06:43:50Z",
       "browser_download_url": "https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/many-ai-cli-0.12.1-windows-x64.zip"
