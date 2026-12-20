@@ -38,22 +38,22 @@ Total: **745,132** lines of code across **1870** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 10 · **Forks**: 5 · **Open issues**: 29 · **Contributors**: 5
+- **Stars**: 10 · **Forks**: 5 · **Open issues**: 30 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 11 · **Open PRs**: 0 · **Closed issues**: 24 · **Open issues**: 5 · **Commits**: 1495
+- **Releases**: 22 · **Merged PRs**: 11 · **Open PRs**: 0 · **Closed issues**: 28 · **Open issues**: 2 · **Commits**: 1495
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 4 | 2 | 0 | 5 | 5 | 181 |
-| last60d | 2026-10-20 | 6 | 5 | 0 | 15 | 5 | 440 |
-| 90d | 2026-09-20 | 7 | 9 | 0 | 24 | 5 | 775 |
-| last180d | 2026-06-22 | 14 | 11 | 0 | 24 | 5 | 1234 |
-| 360d | 2025-12-24 | 22 | 11 | 0 | 24 | 5 | 1428 |
-| last720d | 2024-12-29 | 22 | 11 | 0 | 24 | 5 | 1495 |
+| 30d | 2026-11-20 | 4 | 2 | 0 | 9 | 2 | 82 |
+| last60d | 2026-10-21 | 6 | 5 | 0 | 19 | 2 | 383 |
+| 90d | 2026-09-21 | 7 | 9 | 0 | 28 | 2 | 692 |
+| last180d | 2026-06-23 | 13 | 11 | 0 | 28 | 2 | 1226 |
+| 360d | 2025-12-25 | 22 | 11 | 0 | 28 | 2 | 1428 |
+| last720d | 2024-12-30 | 22 | 11 | 0 | 28 | 2 | 1495 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for many-ai-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:21:50Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:34:57Z._
