@@ -14,12 +14,12 @@ x install many-ai-cli
 
 ## Code insight
 
-Total: **745,132** lines of code across **1870** files in the top 5 languages.
+Total: **745,159** lines of code across **1870** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 295,915 | 5,589 | 4,355 | 614 |
-| Json | 190,114 | 0 | 0 | 191 |
+| Json | 190,141 | 0 | 0 | 191 |
 | Go | 140,797 | 22,434 | 12,233 | 697 |
 | TypeScript | 81,205 | 10,704 | 7,207 | 322 |
 | Css | 14,648 | 1,480 | 929 | 46 |
@@ -33,7 +33,7 @@ Total: **745,132** lines of code across **1870** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.14.0` (2026-12-18)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-22
 - **Assets in release**: 15
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **745,132** lines of code across **1870** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 11 · **Open PRs**: 0 · **Closed issues**: 28 · **Open issues**: 2 · **Commits**: 1495
+- **Releases**: 22 · **Merged PRs**: 11 · **Open PRs**: 0 · **Closed issues**: 28 · **Open issues**: 2 · **Commits**: 1497
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 2 | 0 | 8 | 2 | 82 |
-| last60d | 2026-10-22 | 6 | 4 | 0 | 18 | 2 | 383 |
-| 90d | 2026-09-22 | 7 | 9 | 0 | 28 | 2 | 692 |
-| last180d | 2026-06-24 | 13 | 11 | 0 | 28 | 2 | 1226 |
-| 360d | 2025-12-26 | 22 | 11 | 0 | 28 | 2 | 1428 |
-| last720d | 2024-12-31 | 22 | 11 | 0 | 28 | 2 | 1495 |
+| 30d | 2026-11-22 | 3 | 2 | 0 | 8 | 2 | 84 |
+| last60d | 2026-10-23 | 6 | 3 | 0 | 16 | 2 | 385 |
+| 90d | 2026-09-23 | 7 | 9 | 0 | 28 | 2 | 694 |
+| last180d | 2026-06-25 | 13 | 11 | 0 | 28 | 2 | 1228 |
+| 360d | 2025-12-27 | 22 | 11 | 0 | 28 | 2 | 1430 |
+| last720d | 2025-01-01 | 22 | 11 | 0 | 28 | 2 | 1497 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for many-ai-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:13:49Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:50:11Z._
