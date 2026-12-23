@@ -14,15 +14,15 @@ x install many-ai-cli
 
 ## Code insight
 
-Total: **745,159** lines of code across **1870** files in the top 5 languages.
+Total: **756,803** lines of code across **1887** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 295,915 | 5,589 | 4,355 | 614 |
-| Json | 190,141 | 0 | 0 | 191 |
+| Rust | 304,550 | 5,755 | 4,666 | 624 |
+| Json | 190,501 | 0 | 0 | 192 |
 | Go | 140,797 | 22,434 | 12,233 | 697 |
-| TypeScript | 81,205 | 10,704 | 7,207 | 322 |
-| Css | 14,648 | 1,480 | 929 | 46 |
+| TypeScript | 83,561 | 10,996 | 7,427 | 327 |
+| Css | 14,854 | 1,499 | 938 | 47 |
 
 ## Source
 
@@ -42,18 +42,18 @@ Total: **745,159** lines of code across **1870** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 11 · **Open PRs**: 0 · **Closed issues**: 28 · **Open issues**: 2 · **Commits**: 1497
+- **Releases**: 22 · **Merged PRs**: 11 · **Open PRs**: 0 · **Closed issues**: 28 · **Open issues**: 2 · **Commits**: 1500
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 2 | 0 | 8 | 2 | 84 |
-| last60d | 2026-10-23 | 6 | 3 | 0 | 16 | 2 | 385 |
-| 90d | 2026-09-23 | 7 | 9 | 0 | 28 | 2 | 694 |
-| last180d | 2026-06-25 | 13 | 11 | 0 | 28 | 2 | 1228 |
-| 360d | 2025-12-27 | 22 | 11 | 0 | 28 | 2 | 1430 |
-| last720d | 2025-01-01 | 22 | 11 | 0 | 28 | 2 | 1497 |
+| 30d | 2026-11-23 | 3 | 2 | 0 | 8 | 2 | 87 |
+| last60d | 2026-10-24 | 6 | 3 | 0 | 16 | 2 | 388 |
+| 90d | 2026-09-24 | 7 | 9 | 0 | 28 | 2 | 697 |
+| last180d | 2026-06-26 | 13 | 11 | 0 | 28 | 2 | 1231 |
+| 360d | 2025-12-28 | 22 | 11 | 0 | 28 | 2 | 1433 |
+| last720d | 2025-01-02 | 22 | 11 | 0 | 28 | 2 | 1500 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for many-ai-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:50:11Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:50:11Z._
