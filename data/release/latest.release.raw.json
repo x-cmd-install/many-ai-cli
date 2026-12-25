@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 17453832,
       "digest": "sha256:f1a78283c0dd3cdc79fc52f9a8f55a2a6e73d705535c4979899034097719e302",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-18T02:20:18Z",
       "updated_at": "2026-12-18T02:20:19Z",
       "browser_download_url": "https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.14.0/many-ai-cli-0.14.0-linux-x64.deb"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 22083480,
       "digest": "sha256:060b45fabf5a2b363a98c4784839c588437d0f612d001e4c9cf80d59aa3a7443",
-      "download_count": 66,
+      "download_count": 89,
       "created_at": "2026-12-18T02:20:19Z",
       "updated_at": "2026-12-18T02:20:21Z",
       "browser_download_url": "https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.14.0/many-ai-cli-0.14.0-windows-x64.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 1274,
       "digest": "sha256:7225781581a4ea89b9a347e1bc17945cc373dde47de4c801a1c62a376228c4ad",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-18T02:20:17Z",
       "updated_at": "2026-12-18T02:20:17Z",
       "browser_download_url": "https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.14.0/SHA256SUMS.txt"
