@@ -14,14 +14,14 @@ x install many-ai-cli
 
 ## Code insight
 
-Total: **756,828** lines of code across **1888** files in the top 5 languages.
+Total: **757,097** lines of code across **1889** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 304,550 | 5,755 | 4,666 | 624 |
+| Rust | 304,632 | 5,758 | 4,670 | 624 |
 | Json | 190,526 | 0 | 0 | 193 |
 | Go | 140,797 | 22,434 | 12,233 | 697 |
-| TypeScript | 83,561 | 10,996 | 7,427 | 327 |
+| TypeScript | 83,741 | 11,015 | 7,444 | 328 |
 | Css | 14,854 | 1,499 | 938 | 47 |
 
 ## Source
@@ -33,7 +33,7 @@ Total: **756,828** lines of code across **1888** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.14.0` (2026-12-18)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-28
 - **Assets in release**: 15
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **756,828** lines of code across **1888** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 11 · **Open PRs**: 0 · **Closed issues**: 28 · **Open issues**: 2 · **Commits**: 1501
+- **Releases**: 22 · **Merged PRs**: 11 · **Open PRs**: 0 · **Closed issues**: 28 · **Open issues**: 2 · **Commits**: 1502
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 2 | 0 | 5 | 2 | 30 |
-| last60d | 2026-10-28 | 6 | 3 | 0 | 13 | 2 | 352 |
-| 90d | 2026-09-28 | 6 | 9 | 0 | 28 | 2 | 611 |
-| last180d | 2026-06-30 | 13 | 11 | 0 | 28 | 2 | 1189 |
-| 360d | 2026-01-01 | 22 | 11 | 0 | 28 | 2 | 1434 |
-| last720d | 2025-01-06 | 22 | 11 | 0 | 28 | 2 | 1501 |
+| 30d | 2026-11-28 | 3 | 1 | 0 | 5 | 2 | 31 |
+| last60d | 2026-10-29 | 6 | 3 | 0 | 13 | 2 | 353 |
+| 90d | 2026-09-29 | 6 | 9 | 0 | 28 | 2 | 612 |
+| last180d | 2026-07-01 | 13 | 11 | 0 | 28 | 2 | 1190 |
+| 360d | 2026-01-02 | 22 | 11 | 0 | 28 | 2 | 1435 |
+| last720d | 2025-01-07 | 22 | 11 | 0 | 28 | 2 | 1502 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for many-ai-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:26:20Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:20:26Z._
